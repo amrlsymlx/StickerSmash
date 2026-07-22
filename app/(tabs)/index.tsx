@@ -13,6 +13,7 @@ export default function Index() {
       <View style={styles.imageContainer}>
         <ImageViewer imgSource={PlaceholderImage} />
       </View>
+      
       <View style={styles.footerContainer}>
          <Button theme="primary" label="Choose a photo" />
         <Button label="Use this photo" />
