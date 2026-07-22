@@ -31,10 +31,12 @@ export default function Index() {
       <View style={styles.imageContainer}>
         <ImageViewer imgSource={PlaceholderImage} selectedImage={selectedImage} />
       </View>
+
       <View style={styles.footerContainer}>
-        <Button theme="primary" label="Choose a photo" onPress={pickImageAsync} />
+        <Button label="Choose a photo" theme="primary" onPress={pickImageAsync} />
         <Button label="Use this photo" />
       </View>
+
     </View>
   );
 }
@@ -45,11 +47,14 @@ const styles = StyleSheet.create({
     backgroundColor: '#25292e',
     alignItems: 'center',
   },
+
   imageContainer: {
     flex: 1,
   },
+
   footerContainer: {
     flex: 1 / 3,
     alignItems: 'center',
   },
+  
 });
